@@ -5,5 +5,10 @@ Tenemos al jugador en la parte inferior de la pantalla siempre avanzando hacia a
 ![Title_screen](https://github.com/creativecore30/Run_Or_Die/blob/master/Mockup_prototipo.png "Main_Screen")
 
 ## Mockup_Gameplay
+
 ![Title_screen](https://github.com/creativecore30/Run_Or_Die/blob/master/mockup_gameplay.png "Main_Screen")
+
+## Mockup_Pause
+
+![Title_screen](https://github.com/creativecore30/Run_Or_Die/blob/master/pause_screen_run_Or_die.png "Main_Screen")
 
